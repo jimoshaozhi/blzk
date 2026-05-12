@@ -1,0 +1,40 @@
+{
+  "name": "site",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev --hostname 0.0.0.0 --port 3000",
+    "dev:local": "next dev",
+    "build": "next build",
+    "start": "next start --hostname 0.0.0.0 --port 3000",
+    "start:local": "next start",
+    "tunnel:localhostrun": "node lhr-tunnel.js",
+    "tunnel:cloudflare": "node scripts/cloudflare-tunnel.js",
+    "expose": "node scripts/expose.js tunnel:localhostrun",
+    "expose:cloudflare": "node scripts/expose.js tunnel:cloudflare",
+    "lint": "eslint"
+  },
+  "dependencies": {
+    "cloudflared": "^0.7.1",
+    "docx": "^9.6.1",
+    "exceljs": "^4.4.0",
+    "file-saver": "^2.0.5",
+    "lucide-react": "^1.0.1",
+    "next": "16.2.1",
+    "react": "19.2.4",
+    "react-dom": "19.2.4",
+    "tunnelmole": "^2.4.0"
+  },
+  "devDependencies": {
+    "@tailwindcss/postcss": "^4",
+    "@types/file-saver": "^2.0.7",
+    "@types/node": "^20",
+    "@types/react": "^19",
+    "@types/react-dom": "^19",
+    "eslint": "^9",
+    "eslint-config-next": "16.2.1",
+    "localtunnel": "^2.0.2",
+    "tailwindcss": "^4",
+    "typescript": "^5"
+  }
+}
